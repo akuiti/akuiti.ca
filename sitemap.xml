@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://akuiti.ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/services/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/a-propos/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/services/licensing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/licensing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/licences/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/services/licences/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/licences/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/licensing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/services/technology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/technology/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/technologies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/services/technologies/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/technologies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/technology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/services/management/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/management/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/gestion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/services/gestion/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/gestion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/management/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/services/talent/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/talent/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/talents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/services/talents/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/talents/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/talent/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/services/netsuite/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/netsuite/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/netsuite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+  <url>
+    <loc>https://akuiti.ca/fr/services/netsuite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://akuiti.ca/fr/services/netsuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akuiti.ca/services/netsuite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akuiti.ca/"/>
+  </url>
+</urlset>

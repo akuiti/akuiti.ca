@@ -1,0 +1,1696 @@
+# Akuiti — full site text (English and French)
+
+
+## https://akuiti.ca/ (en)
+
+Akuiti — Independent Oracle Licensing & Technology Consulting
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Independent Oracle consulting · Montréal
+Oracle licensing clarity,
+without
+the conflict of interest.
+Akuiti provides highly specialised IT consulting — Oracle licensing and audit defence, database and middleware technology, and the leadership to deliver both. Independent, senior and bilingual.
+Book a discovery call
+Explore services
+Every engagement starts with your actual licence position — measured, not guessed.
+Independent by design
+Not an Oracle partner. No products to resell, no sales agenda behind the advice.
+Licensing to architecture
+From audit defence and ULA certification to WebLogic and APEX engineering.
+English · Français
+Bilingual consulting, deliverables and support in both languages.
+Montréal-based
+Serving clients across Canada and beyond — remote-first, on-site when needed.
+What we do
+Five practices, one standard of care
+Oracle licensing is the backbone. Technology, leadership, specialist talent and NetSuite contract support complete the picture. Each practice stands alone; together they cover more of your decisions.
+Oracle Licensing Services
+Compliance, audit defence, contract and support optimisation for cloud and on-premises estates — independent advice at every step.
+Learn more
+Oracle Technology & Architecture
+APEX development, WebLogic expertise, middleware architecture, disaster recovery, migrations and monitoring.
+Learn more
+Team, Project & Practice Management
+Project and product delivery, team leadership, and consulting-practice design for internal teams.
+Learn more
+Recruitment & Resourcing
+Permanent and contract placement of specialised Oracle talent, tailored to your needs.
+Learn more
+NetSuite Contract Management
+Buyer-side support for NetSuite purchasing, contract renewals, non-renewal and planned exits.
+Learn more
+Why independence matters
+Your advisor should not be your salesperson.
+When licensing advice comes from someone who earns on what you buy, the advice bends. Akuiti is not an Oracle partner and does not resell Oracle products or services. Every recommendation is measured against one question: what is the right outcome for your organisation?
+No reseller margin. No partner quota. No agenda but yours.
+Optimisation before procurement.
+We reduce what you owe before discussing anything you might buy.
+Plain answers in audits.
+Measured positions, defensible numbers, no theatre.
+Negotiation from your side of the table.
+Support that starts from your position, not the vendor's.
+How we work
+A calm, methodical path from uncertainty to control
+Discovery call
+A short, confidential conversation about your estate, your risk and your objective. No fee, no obligation.
+Assessment
+Contracts, deployments and usage analysed in detail — with clear findings you can act on.
+Roadmap
+Prioritised, realistic options — remediation, optimisation, negotiation — sequenced and costed.
+Execution & support
+We stand beside you through audits, certifications and migrations, as hands-on as you need.
+Common questions
+Straight answers, before you ask
+We just received an Oracle audit letter. What should we do first?
+Don't panic, and don't sign anything yet. The first 30 days matter: acknowledge the letter, control the flow of data, and get an independent read of your real exposure before the first call with the auditors. A short licence risk assessment is usually the right first move — it tells you what the auditors are likely to find before they find it.
+Are you an Oracle partner?
+No. Akuiti is not an Oracle partner and does not resell Oracle products or services. Our advice carries no sales agenda — which is exactly what you want in licensing matters.
+What is a ULA, and what happens at certification?
+An Unlimited License Agreement lets you deploy certain products without counting licences. The trap is the exit: at certification, anything outside the agreed product list can need re-licensing. We negotiate ULAs and prepare certifications so that what you walk away with is what you actually use.
+See all questions
+Have an Oracle question that needs a straight answer?
+Tell us the situation. The first conversation is free, confidential and genuinely useful.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/index.html (fr)
+
+Akuiti — Conseils indépendants en licences et technologies Oracle
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Conseils Oracle indépendants · Montréal
+Des licences Oracle limpides,
+sans
+conflit d'intérêts.
+Akuiti fournit des services-conseils hautement spécialisés : licences et défense d'audit Oracle, technologies de base de données et de middleware, et le leadership pour livrer le tout. Indépendant, senior et bilingue.
+Réserver un appel découverte
+Explorer les services
+Chaque mandat commence par votre position réelle en licences — mesurée, pas devinée.
+Indépendant par conception
+Ni partenaire d'Oracle, ni revendeur — aucun produit à vendre derrière nos conseils.
+Des licences à l'architecture
+De la défense d'audit et de la certification ULA à l'ingénierie WebLogic et APEX.
+Français · English
+Conseils, livrables et soutien dans les deux langues.
+Basé à Montréal
+Au service de clients partout au Canada et ailleurs — à distance d'abord, sur place au besoin.
+Ce que nous faisons
+Cinq pratiques, une même exigence
+Les licences Oracle sont la colonne vertébrale. Les technologies, le leadership, les talents spécialisés et la gestion des contrats NetSuite complètent l'offre. Chaque pratique tient seule ; ensemble, elles éclairent davantage de décisions.
+Services de licences Oracle
+Conformité, défense d'audit, optimisation des contrats et du soutien — pour vos environnements infonuagiques et sur place, des conseils indépendants à chaque étape.
+En savoir plus
+Technologies et architecture Oracle
+Développement APEX, expertise WebLogic, architecture middleware, reprise après sinistre, migrations et surveillance.
+En savoir plus
+Gestion d'équipes, de projets et de pratiques
+Livraison de projets et de produits, leadership d'équipe et conception de pratiques-conseils.
+En savoir plus
+Recrutement et dotation
+Placement permanent et contractuel de talents Oracle spécialisés, adapté à vos besoins.
+En savoir plus
+Gestion des contrats NetSuite
+Conseils côté acheteur pour l'achat, le renouvellement, le non-renouvellement et la résiliation de contrats NetSuite.
+En savoir plus
+Pourquoi l'indépendance compte
+Votre conseiller ne devrait pas être votre vendeur.
+Quand les conseils sur les licences viennent de quelqu'un qui gagne sur ce que vous achetez, les conseils penchent. Akuiti n'est pas un partenaire d'Oracle et ne revend ni produits ni services Oracle. Chaque recommandation se mesure à une seule question : quel est le bon résultat pour votre organisation ?
+Aucune marge de revendeur. Aucun quota de partenaire. Aucun agenda que le vôtre.
+L'optimisation avant l'achat.
+Nous réduisons ce que vous devez avant de parler de ce que vous pourriez acheter.
+Des réponses claires en audit.
+Des positions mesurées, des chiffres défendables, aucun théâtre.
+La négociation de votre côté de la table.
+Un appui qui part de votre position, pas de celle du vendeur.
+Notre façon de travailler
+Un chemin calme et méthodique de l'incertitude au contrôle
+Appel découverte
+Une conversation courte et confidentielle sur votre environnement, vos risques et votre objectif. Gratuit, sans engagement.
+Évaluation
+Contrats, déploiements et usage analysés en détail — avec des constats clairs et exploitables.
+Feuille de route
+Des options priorisées et réalistes — atténuation, optimisation, négociation — séquencées et chiffrées.
+Exécution et soutien
+Nous restons à vos côtés pendant les audits, certifications et migrations — aussi présents que nécessaire.
+Questions fréquentes
+Des réponses franches, avant même de demander
+Nous venons de recevoir une lettre d'audit d'Oracle. Que faire d'abord ?
+Ne paniquez pas et ne signez rien. Les 30 premiers jours comptent : accusez réception, contrôlez le flux de données et obtenez une lecture indépendante de votre exposition réelle avant le premier appel avec les auditeurs. Une courte évaluation des risques de licences est habituellement le bon premier pas — elle vous dit ce que les auditeurs risquent de trouver avant qu'ils ne le trouvent.
+Êtes-vous partenaire d'Oracle ?
+Non. Akuiti n'est ni partenaire d'Oracle ni revendeur de produits ou services Oracle. Nos conseils ne portent aucun agenda de vente — exactement ce qu'il faut en matière de licences.
+Qu'est-ce qu'une ULA et que se passe-t-il à la certification ?
+Une entente de licence illimitée (ULA) permet de déployer certains produits sans compter les licences. Le piège est la sortie : lors de la certification, tout ce qui se trouve hors de la liste de produits convenue peut devoir être relicencié. Nous négocions les ULA et préparons les certifications pour que ce que vous conservez soit ce que vous utilisez vraiment.
+Voir toutes les questions
+Une question Oracle qui mérite une réponse franche ?
+Racontez-nous la situation. La première conversation est gratuite, confidentielle et vraiment utile.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/services/index.html (en)
+
+Services — Oracle Licensing, NetSuite Contracts & More | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Services
+Five practices, one standard of care
+Oracle licensing is the backbone. Add technology, leadership, specialist talent and NetSuite contract management as your decisions demand. Each practice stands alone.
+01
+Oracle Licensing Services
+Compliance, audit defence, contract and support optimisation for cloud and on-premises estates — with independent advice at every step.
+Details
+02
+Oracle Technology & Architecture
+APEX development, WebLogic expertise, middleware architecture, disaster recovery, migrations and monitoring.
+Details
+03
+Team, Project & Practice Management
+Project and product delivery, team leadership, and consulting-practice design for internal teams.
+Details
+04
+Recruitment & Resourcing
+Permanent and contract placement of specialised Oracle talent, tailored to your needs.
+Details
+05
+NetSuite Contract Management
+Buyer-side support for NetSuite purchasing, contract renewals, non-renewal and termination planning.
+Details
+Not sure which practice you need?
+Most engagements start with a licensing question and grow from there. Start with the discovery call — we'll route it from there.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/services/index.html (fr)
+
+Services — licences Oracle, contrats NetSuite et plus | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Services
+Cinq pratiques, une même exigence
+Les licences Oracle sont la colonne vertébrale. Technologies, leadership, talents spécialisés et gestion des contrats NetSuite s'ajoutent selon vos décisions. Chaque pratique tient seule.
+01
+Services de licences Oracle
+Conformité, défense d'audit, optimisation des contrats et du soutien — pour vos environnements infonuagiques et sur place, des conseils indépendants à chaque étape.
+Détails
+02
+Technologies et architecture Oracle
+Développement APEX, expertise WebLogic, architecture middleware, reprise après sinistre, migrations et surveillance.
+Détails
+03
+Gestion d'équipes, de projets et de pratiques
+Livraison de projets et de produits, leadership d'équipe et conception de pratiques-conseils.
+Détails
+04
+Recrutement et dotation
+Placement permanent et contractuel de talents Oracle spécialisés, adapté à vos besoins.
+Détails
+05
+Gestion des contrats NetSuite
+Conseils côté acheteur pour l'achat, le renouvellement, le non-renouvellement et la résiliation de contrats NetSuite.
+Détails
+Incertain de la pratique qu'il vous faut ?
+La plupart des mandats commencent par une question de licences et grandissent à partir de là. Commencez par l'appel découverte — nous ferons le reste.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/faq/index.html (en)
+
+FAQ — Oracle Licensing, Audits, ULAs and Java | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+FAQ
+Frequently asked questions
+The questions clients ask before they become clients — answered the way we'd answer on a call.
+We just received an Oracle audit letter. What should we do first?
+Don't panic, and don't sign anything yet. The first 30 days matter: acknowledge the letter, control the flow of data, and get an independent read of your real exposure before the first call with the auditors. A short licence risk assessment is usually the right first move — it tells you what the auditors are likely to find before they find it.
+What does an Oracle licence assessment include?
+Your entitlements (contracts, orders, support history), your deployments (what's installed and actually used — including the tricky parts like options and management packs), a gap analysis between the two, a risk evaluation, and a prioritised optimisation roadmap. The output is a defensible position, documented.
+Are you an Oracle partner?
+No. Akuiti is not an Oracle partner and does not resell Oracle products or services. Our advice carries no sales agenda — which is exactly what you want in licensing matters.
+What is a ULA, and what happens at certification?
+An Unlimited License Agreement lets you deploy certain products without counting licences. The trap is the exit: at certification, anything outside the agreed product list can need re-licensing. We negotiate ULAs and prepare certifications so that what you walk away with is what you actually use.
+How is Java licensed today?
+Java licensing has shifted repeatedly — subscription models, employee-based metrics, and rules that catch organisations simply running Java in production. A review maps your actual usage to the current models and produces a cost-reduction roadmap.
+Do you work with cloud deployments (OCI, AWS, Azure)?
+Yes. Licence rules differ across OCI, AWS and Azure — some deployment patterns are fine, others create real exposure. We assess cloud designs before you commit, and cloud migration is one of the most common triggers for a licensing review.
+Can you help during a divestiture or carve-out?
+Yes — transitional arrangements and carve-outs are specialised work. Licence entitlements don't always follow assets, and getting separation agreements right requires both licensing and technical fluency.
+What do engagements look like — fees and duration?
+Most engagements start with a free discovery call, then a fixed-scope assessment. Larger defence and negotiation mandates run on a defined retainer. You always know the fee and the deliverable before work begins.
+Which languages do you deliver in?
+Both. Consulting, deliverables and support in English or French — and bilingual documents when your teams are.
+Do you cover vendors other than Oracle?
+Yes, through partner experts in Microsoft, SAP and IBM licensing — one coordinated position across your whole estate.
+Question not on the list?
+Ask it directly — the first conversation is free.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/faq/index.html (fr)
+
+FAQ — licences Oracle, audits, ULA et Java | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+FAQ
+Questions fréquentes
+Les questions que les clients posent avant de devenir clients — répondues comme nous le ferions au téléphone.
+Nous venons de recevoir une lettre d'audit d'Oracle. Que faire d'abord ?
+Ne paniquez pas et ne signez rien. Les 30 premiers jours comptent : accusez réception, contrôlez le flux de données et obtenez une lecture indépendante de votre exposition réelle avant le premier appel avec les auditeurs. Une courte évaluation des risques de licences est habituellement le bon premier pas — elle vous dit ce que les auditeurs risquent de trouver avant qu'ils ne le trouvent.
+Que comprend une évaluation des licences Oracle ?
+Vos droits (contrats, commandes, historique de soutien), vos déploiements (ce qui est installé et réellement utilisé — y compris les subtilités comme les options et les management packs), une analyse des écarts entre les deux, une évaluation des risques et une feuille de route d'optimisation priorisée. Le résultat : une position défendable, documentée.
+Êtes-vous partenaire d'Oracle ?
+Non. Akuiti n'est ni partenaire d'Oracle ni revendeur de produits ou services Oracle. Nos conseils ne portent aucun agenda de vente — exactement ce qu'il faut en matière de licences.
+Qu'est-ce qu'une ULA et que se passe-t-il à la certification ?
+Une entente de licence illimitée (ULA) permet de déployer certains produits sans compter les licences. Le piège est la sortie : lors de la certification, tout ce qui se trouve hors de la liste de produits convenue peut devoir être relicencié. Nous négocions les ULA et préparons les certifications pour que ce que vous conservez soit ce que vous utilisez vraiment.
+Comment Java est-il licencié aujourd'hui ?
+Les règles de licence Java ont changé à plusieurs reprises — modèles d'abonnement, métriques par employé et règles qui touchent les organisations qui font simplement tourner Java en production. Une révision associe votre usage réel aux modèles actuels et produit une feuille de route de réduction des coûts.
+Travaillez-vous avec les déploiements infonuagiques (OCI, AWS, Azure) ?
+Oui. Les règles de licence diffèrent selon OCI, AWS et Azure — certaines configurations vont bien, d'autres créent une exposition réelle. Nous évaluons les conceptions infonuagiques avant votre engagement, et la migration infonuagique est l'un des déclencheurs les plus fréquents de révision des licences.
+Pouvez-vous nous aider lors d'une cession ou d'un carve-out ?
+Oui — les arrangements transitoires et les carve-outs sont un travail spécialisé. Les droits de licence ne suivent pas toujours les actifs, et bien structurer les ententes de séparation exige une double aisance : licences et technique.
+À quoi ressemblent les mandats — honoraires et durée ?
+La plupart des mandats commencent par un appel découverte gratuit, puis une évaluation à portée fixe. Les mandats plus importants de défense et de négociation se font sous réserve définie. Vous connaissez toujours les honoraires et le livrable avant le début des travaux.
+Dans quelles langues livrez-vous ?
+Les deux. Conseils, livrables et soutien en français ou en anglais — et des documents bilingues quand vos équipes le sont.
+Couvrez-vous d'autres éditeurs qu'Oracle ?
+Oui, par des experts partenaires en licences Microsoft, SAP et IBM — une position coordonnée pour tout votre parc.
+Votre question n'est pas dans la liste ?
+Posez-la directement — la première conversation est gratuite.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/contact/index.html (en)
+
+Contact | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Contact
+Tell us where you are and where you need to be. We reply within one business day.
+General enquiries
+info@akuiti.ca
+Careers & candidates
+jobs@akuiti.ca
+Location
+Montréal, Québec, Canada
+Response time
+Within one business day
+What helps us help you
+The situation — an audit letter, a renewal, a ULA, a doubt
+The products in scope, if you know them
+Your timeline — calm, urgent or somewhere between
+An NDA request if you want one; confidentiality is the default anyway
+Send a message
+Your name
+*
+Email
+*
+Organisation (optional)
+Topic
+Oracle licensing
+Oracle audit
+ULA / certification
+Java licensing
+NetSuite contracts
+Technology / architecture
+Management
+Recruitment
+Other
+Your message
+*
+This form opens your email client with everything pre-filled — nothing is stored on this site. You can also write to us directly at info@akuiti.ca.
+Send message
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/contact/index.html (fr)
+
+Contactez-nous | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Contactez-nous
+Contact
+Contactez-nous
+Dites-nous où vous êtes et où vous devez aller. Nous répondons en un jour ouvrable.
+Demandes générales
+info@akuiti.ca
+Carrières et candidats
+jobs@akuiti.ca
+Lieu
+Montréal, Québec, Canada
+Délai de réponse
+En un jour ouvrable
+Ce qui nous aide à vous aider
+La situation — une lettre d'audit, un renouvellement, une ULA, un doute
+Les produits visés, si vous les connaissez
+Votre échéancier — calme, urgent ou entre les deux
+Une entente de confidentialité au besoin ; la discrétion est la règle par défaut
+Écrivez-nous
+Votre nom
+*
+Courriel
+*
+Organisation (optionnel)
+Sujet
+Licences Oracle
+Audit Oracle
+ULA / certification
+Licences Java
+Contrats NetSuite
+Technologie / architecture
+Gestion
+Recrutement
+Autre
+Votre message
+*
+Ce formulaire ouvre votre logiciel de courriel avec tout prérempli — rien n'est stocké sur ce site. Vous pouvez aussi nous écrire directement à info@akuiti.ca.
+Envoyer
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/cookies/index.html (en)
+
+Cookie Policy | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Cookies
+Cookie policy
+Akuiti keeps this short because there is almost nothing to disclose. Last updated: 22 September 2026.
+The one cookie we may set
+When you switch between the light and dark colour theme, this site stores your preference in a single first-party cookie so the site remembers it on your next visit. That is the only cookie this site uses.
+The cookie is set only if you use the theme toggle. If you never touch it, nothing is stored. It contains no personal information and is never shared with anyone.
+Name
+Purpose
+Type
+Duration
+theme
+Remembers your light / dark display preference
+First-party, strictly functional
+1 year
+What we do not use
+No analytics or audience-measurement cookies
+No advertising or retargeting cookies
+No third-party cookies of any kind
+No cookies are required to browse the site or use the contact form
+Managing or deleting the cookie
+You can delete the cookie or block it entirely in your browser settings — the site will keep working normally and simply follow your system’s colour preference. Clearing cookies for this site in your browser removes it immediately.
+Questions
+Write to
+info@akuiti.ca
+if anything here is unclear.
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/cookies/index.html (fr)
+
+Politique relative aux témoins (cookies) | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Témoins (cookies)
+Confidentialité
+Politique relative aux témoins (cookies)
+Akuiti garde ceci court, car il n'y a presque rien à divulguer. Dernière mise à jour : 22 septembre 2026.
+Le seul témoin que nous pouvons déposer
+Lorsque vous basculez entre le thème clair et le thème sombre, ce site enregistre votre préférence dans un seul témoin (cookie) interne afin de s’en souvenir à votre prochaine visite. C’est le seul témoin utilisé par ce site.
+Le témoin n’est déposé que si vous utilisez le bouton de thème. Si vous ne l’utilisez jamais, rien n’est stocké. Il ne contient aucune donnée personnelle et n’est jamais partagé.
+Nom
+Finalité
+Type
+Durée
+theme
+Retient votre préférence d’affichage clair / sombre
+Interne, strictement fonctionnel
+1 an
+Ce que nous n’utilisons pas
+Aucun témoin de mesure d’audience ou d’analytique
+Aucun témoin publicitaire ou de reciblage
+Aucun témoin tiers, quel qu’il soit
+Aucun témoin n’est requis pour naviguer sur le site ni pour utiliser le formulaire de contact
+Gérer ou supprimer le témoin
+Vous pouvez supprimer ce témoin ou le bloquer entièrement dans les réglages de votre navigateur — le site continuera de fonctionner normalement et suivra simplement la préférence de couleur de votre système. Effacer les témoins de ce site dans votre navigateur le supprime immédiatement.
+Questions
+Écrivez à
+info@akuiti.ca
+si quoi que ce soit ici n’est pas clair.
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/about/index.html (en)
+
+About Akuiti — Independent Oracle Consulting in Montréal
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+About
+Independence is the service
+Akuiti is an independent IT consulting firm based in Montréal, Québec. We provide highly specialised consulting in Oracle licensing and Oracle technology to a variety of clients — enterprises, public-sector organisations, and the advisors who serve them.
+Why we exist
+Most licensing advice comes bundled with a sales interest: partners who earn when you buy more, resellers whose margin depends on your renewal, consultants whose firm resells the very products they're advising you on. The result is advice that bends, quietly, toward procurement.
+Akuiti was built to be the other kind of advisor. We are not an Oracle partner. We do not resell Oracle products or services. When we tell you a licence position is defensible, or that a ULA exit should be delayed, or that you need less than you were quoted — there is nothing behind that advice but the analysis.
+We pair that independence with genuine depth: licensing work that understands the technology underneath, and technology work that understands the licence consequences. The two disciplines rarely live in the same firm. They should.
+How we work
+What you can count on
+Independent by design
+Not an Oracle partner. No products to resell, no quotas behind the advice.
+Senior-only
+You get the specialist — not a junior team carrying the specialist's name.
+Bilingual
+English and French: consulting, deliverables and support in both.
+Practical deliverables
+Worksheets, scripts and reports your team can run without us.
+Full-stack Oracle
+Licensing and audit defence, plus the database and middleware beneath it.
+Montréal-based
+Remote-first, on-site when needed, working across time zones.
+The working model
+Clear scope before work begins — you know the fee and the deliverable
+Fixed-fee options for assessments and playbooks
+Confidential by default; NDAs welcome
+Deliverables designed to be handed over, not held hostage
+In their words
+The measure of the firm
+A client once summed it up better than we could: “You're the only advisor at this table who doesn't get paid more if we buy more.” That's the whole idea.
+Let's find out if we're the right fit
+One conversation, no obligation — tell us what you're facing.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/a-propos/index.html (fr)
+
+À propos d'Akuiti — conseils Oracle indépendants à Montréal
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+À propos
+L'indépendance, c'est le service
+Akuiti est un cabinet de conseils TI indépendant basé à Montréal, au Québec. Nous offrons des services-conseils hautement spécialisés en licences et technologies Oracle à une variété de clients — entreprises, organisations du secteur public et leurs conseillers.
+Pourquoi nous existons
+La plupart des conseils en licences arrivent avec un intérêt de vente : des partenaires qui gagnent quand vous achetez davantage, des revendeurs dont la marge dépend de votre renouvellement, des conseillers dont la firme revend les très produits sur lesquels ils vous conseillent. Résultat : des conseils qui pencent, discrètement, vers l'achat.
+Akuiti a été bâti pour être l'autre genre de conseiller. Nous ne sommes pas un partenaire d'Oracle. Nous ne revendons ni produits ni services Oracle. Quand nous vous disons qu'une position de licences est défendable, qu'une sortie d'ULA devrait attendre, ou que vous avez besoin de moins qu'on vous l'a coté — il n'y a rien derrière ce conseil que l'analyse.
+Nous joignons cette indépendance à une vraie profondeur : un travail de licences qui comprend la technologie dessous, et un travail technologique qui comprend les conséquences sur les licences. Les deux disciplines cohabitent rarement dans le même cabinet. Elles devraient.
+Notre façon de travailler
+Ce sur quoi vous pouvez compter
+Indépendant par conception
+Ni partenaire d'Oracle ni revendeur. Aucun produit à vendre derrière nos conseils.
+Senior d'office
+Vous avez le spécialiste — pas une équipe junior portant son nom.
+Bilingue
+Français et anglais : conseils, livrables et soutien dans les deux langues.
+Livrables pratiques
+Des feuilles de travail, scripts et rapports utilisables par votre équipe, sans nous.
+Oracle de bout en bout
+Licences et défense d'audit, plus la base de données et le middleware dessous.
+Basé à Montréal
+À distance d'abord, sur place au besoin, à travers les fuseaux horaires.
+Le modèle de travail
+Une portée claire avant le début des travaux — vous connaissez les honoraires et le livrable
+Des options à honoraires fixes pour les évaluations et les manuels
+Confidentiel par défaut; ententes de confidentialité bienvenues
+Des livrables conçus pour être remis, pas retenus en otage
+En leurs mots
+La mesure du cabinet
+Un client l'a résumé mieux que nous : « Vous êtes le seul conseiller à cette table qui n'est pas payé davantage si nous achetons davantage. » Toute l'idée est là.
+Vérifions si nous sommes le bon choix
+Une conversation, sans engagement — dites-nous ce que vous traversez.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/services/licensing/index.html (en)
+
+Oracle Licensing Services — Audits, ULAs & Compliance | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Services
+/
+Oracle licensing, mastered
+Service 01 — Licensing
+Oracle licensing, mastered
+Compliance, audit defence, contract and support optimisation for your Oracle estate — cloud, on-premises or hybrid. Independent advice from specialists who have lived inside these contracts.
+Offerings
+What we deliver
+01
+Licence risk assessment
+A short, focused review built on discussions of your products, deployments and licences. A fast, honest read of where you stand.
+02
+Licence assessment
+The full picture: detailed contract analysis, deployment analysis, gap analysis, risk evaluation — and an optimisation roadmap you can act on.
+03
+Audit playbook
+A customised method for taking control of an audit before it starts — built around your organisation, licences and deployments.
+04
+Audit defence
+When Oracle decides to audit you, you need expert advice and assistance. We run the process with you, from first letter to final resolution.
+05
+ULA services
+Negotiation of Unlimited License Agreements, and preparation of your exit or certification — so a ULA never becomes a trap.
+06
+Java licensing
+Understanding the complexities of Java licensing, reviewing your actual requirements, and building a customised roadmap to reduce cost.
+07
+Beyond Oracle
+Through partners, Akuiti covers Microsoft, SAP and IBM licensing — your entire IT footprint, one coordinated position.
+Deliverables
+What lands on your desk
+A defensible licence position, fully documented
+A risk register with severity and remediation options
+Audit-response worksheets your team can actually run
+Cost models for renewals, migrations and cloud options
+Negotiation briefing and hands-on support
+An executive summary your board can read in ten minutes
+Triggers
+When clients call us
+An audit letter has just arrived
+A renewal or true-up is approaching
+A ULA is nearing its exit window
+An acquisition, divestiture or carve-out is in motion
+A cloud migration is being planned
+Java usage has become a question, not a fact
+Next step
+The first conversation costs nothing but time
+Tell us the situation — an audit letter, a renewal, a nagging doubt. We'll give you an honest first read and a sensible next step, whether or not that step involves us.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/services/licences/index.html (fr)
+
+Services de licences Oracle — audits, ULA et conformité | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Services
+/
+Licences Oracle, maîtrisées
+Service 01 — Licences
+Licences Oracle, maîtrisées
+Conformité, défense d'audit, optimisation des contrats et du soutien — pour votre environnement Oracle, infonuagique, sur place ou hybride. Des conseils indépendants de spécialistes qui ont vécu à l'intérieur de ces contrats.
+Offres
+Ce que nous livrons
+01
+Évaluation des risques de licences
+Une révision courte et ciblée, fondée sur vos produits, vos déploiements et vos licences. Un état des lieux rapide et honnête.
+02
+Évaluation des licences
+Le portrait complet : analyse détaillée des contrats et des déploiements, analyse des écarts, évaluation des risques — et une feuille de route d'optimisation concrète.
+03
+Manuel d'audit
+Une méthode sur mesure pour reprendre le contrôle d'un audit avant qu'il commence — bâtie autour de votre organisation, vos licences et vos déploiements.
+04
+Défense d'audit
+Quand Oracle décide de vous auditer, il faut des conseils et un appui d'experts. Nous menons le processus avec vous, de la première lettre à la résolution finale.
+05
+Services ULA
+Négociation d'ententes de licences illimitées (ULA) et préparation de votre sortie ou certification — pour qu'une ULA ne devienne jamais un piège.
+06
+Licences Java
+Comprendre les complexités des licences Java, réviser vos besoins réels et bâtir une feuille de route sur mesure pour réduire les coûts.
+07
+Au-delà d'Oracle
+Par des partenariats, Akuiti couvre les licences Microsoft, SAP et IBM — l'ensemble de votre parc TI, une position coordonnée.
+Livrables
+Ce qui atterrit sur votre bureau
+Une position de licences défendable, documentée
+Un registre des risques avec gravité et options d'atténuation
+Des feuilles de travail pour votre réponse à l'audit — utilisables par votre équipe
+Des modèles de coûts pour renouvellements, migrations et options infonuagiques
+Un briefing de négociation et un appui concret
+Un résumé exécutif lisible en dix minutes
+Déclencheurs
+Quand les clients nous appellent
+Une lettre d'audit vient d'arriver
+Un renouvellement ou true-up approche
+Une ULA approche sa fenêtre de sortie
+Une acquisition, cession ou carve-out est en mouvement
+Une migration infonuagique se planifie
+L'usage de Java est devenu une question, pas un fait
+Prochaine étape
+La première conversation ne coûte que du temps
+Racontez-nous la situation — une lettre d'audit, un renouvellement, un doute persistant. Nous vous donnerons une première lecture honnête et une prochaine étape sensée, qu'elle nous implique ou non.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/services/technology/index.html (en)
+
+Oracle Technology & Architecture — APEX, WebLogic, Middleware | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Services
+/
+Oracle technology & architecture
+Service 02 — Technology
+Oracle technology & architecture
+Deep hands-on expertise across the Oracle stack — from APEX applications to WebLogic estates, and the architecture decisions around them.
+Offerings
+What we deliver
+01
+APEX development
+New application development, maintenance and modernisation of existing APEX applications — built to be handed over to your team.
+02
+WebLogic expertise
+Installation, configuration, optimisation and patching of WebLogic and Fusion Middleware estates, done properly the first time.
+03
+Architecture services
+Middleware architecture, disaster recovery design, migrations and product roadmaps — decisions made once, correctly.
+04
+Monitoring & operations
+Implementation and optimisation of monitoring and alerting tools that keep estates quiet, and wake the right people when they aren't.
+Deliverables
+What we build and hand over
+Applications and environments your team can operate without us
+Architecture decision records — the why, not just the what
+Documented, repeatable build and patch procedures
+Monitoring that distinguishes noise from signal
+Runbooks and knowledge transfer as standard deliverables
+Triggers
+When clients call us
+An APEX app needs building — or rescuing
+WebLogic estates have drifted from best practice
+A migration or DR project needs a plan
+Monitoring fatigue has set in
+An architecture needs an independent review
+Next step
+Technology questions welcome
+From a stuck patch cycle to a full middleware redesign, start with a conversation. We'll tell you plainly what we'd do — and whether you need us to do it.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/services/technologies/index.html (fr)
+
+Technologies et architecture Oracle — APEX, WebLogic, middleware | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Services
+/
+Technologies et architecture Oracle
+Service 02 — Technologies
+Technologies et architecture Oracle
+Une expertise concrète de toute la pile Oracle — des applications APEX aux environnements WebLogic, en passant par les décisions d'architecture qui les entourent.
+Offres
+Ce que nous livrons
+01
+Développement APEX
+Développement de nouvelles applications, maintenance et modernisation d'applications APEX existantes — conçues pour être remises à votre équipe.
+02
+Expertise WebLogic
+Installation, configuration, optimisation et application de correctifs pour WebLogic et Fusion Middleware — bien fait, dès la première fois.
+03
+Services d'architecture
+Architecture middleware, conception de reprise après sinistre, migrations et feuilles de route produits — des décisions prises une fois, correctement.
+04
+Surveillance et opérations
+Implantation et optimisation d'outils de surveillance et d'alerte qui gardent les environnements calmes — et qui réveillent les bonnes personnes sinon.
+Livrables
+Ce que nous bâtissons et remettons
+Des applications et des environnements que votre équipe peut opérer sans nous
+Des dossiers de décisions d'architecture — le pourquoi, pas juste le quoi
+Des procédures de déploiement et de correctifs documentées et répétables
+Une surveillance qui distingue le bruit du signal
+Des guides d'exploitation et transfert de connaissances, systématiquement
+Déclencheurs
+Quand les clients nous appellent
+Une application APEX à bâtir — ou à sauver
+Des environnements WebLogic ont dérivé des bonnes pratiques
+Un projet de migration ou de PRA a besoin d'un plan
+La fatigue de surveillance s'est installée
+Une architecture a besoin d'une révision indépendante
+Prochaine étape
+Questions technologiques bienvenues
+D'un cycle de correctifs bloqué à une refonte complète du middleware, tout commence par une conversation. Nous vous dirons franchement ce que nous ferions — et si vous avez besoin de nous pour le faire.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/services/management/index.html (en)
+
+Team, Project & Practice Management | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Services
+/
+Team, project & practice management
+Service 03 — Leadership
+Team, project & practice management
+Sometimes what's missing isn't expertise — it's the leadership to organise it. We provide project and practice management that makes technical teams deliver.
+Offerings
+What we deliver
+01
+Project & product delivery
+Project management and product development for technical initiatives — scoped honestly, tracked transparently, delivered.
+02
+Team leadership
+Team management for technical organisations: clear roles, honest feedback, and momentum that survives the busy weeks.
+03
+Practice design
+Creation and optimisation of consulting practices — including implementing the tools, templates and cadences that make them run.
+Deliverables
+What good looks like
+Plans your team actually updates
+Status reporting executives actually read
+Practice playbooks, templates and tooling
+A delivery rhythm that outlives the engagement
+Triggers
+When clients call us
+A technical project has stalled
+A team needs structure, not supervision
+An internal consulting practice is being built
+Delivery needs to get back on the rails
+Next step
+Leadership on demand
+Interim or long-term, embedded or advisory — tell us what the team needs and we'll tell you honestly whether we're the right fit.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/services/gestion/index.html (fr)
+
+Gestion d'équipes, de projets et de pratiques | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Services
+/
+Gestion d'équipes, de projets et de pratiques
+Service 03 — Leadership
+Gestion d'équipes, de projets et de pratiques
+Parfois, ce qui manque n'est pas l'expertise — c'est le leadership pour l'organiser. Nous offrons une gestion de projets et de pratiques qui fait livrer les équipes techniques.
+Offres
+Ce que nous livrons
+01
+Livraison de projets et de produits
+Gestion de projets et développement de produits pour des initiatives techniques — portée honnête, suivi transparent, livraison au rendez-vous.
+02
+Leadership d'équipe
+Gestion d'équipes pour organisations techniques : rôles clairs, rétroaction honnête et élan qui survit aux semaines chargées.
+03
+Conception de pratiques
+Création et optimisation de pratiques de conseil — y compris l'implantation des outils, gabarits et cadences qui les font tourner.
+Livrables
+À quoi ressemble le travail bien fait
+Des plans que votre équipe met vraiment à jour
+Des rapports d'état que les dirigeants lisent vraiment
+Des guides de pratique, gabarits et outillage
+Un rythme de livraison qui survit au mandat
+Déclencheurs
+Quand les clients nous appellent
+Un projet technique est à l'arrêt
+Une équipe a besoin de structure, pas de supervision
+Une pratique-conseils interne se construit
+La livraison doit repartir sur les rails
+Prochaine étape
+Du leadership à la demande
+Intérimaire ou à long terme, intégré ou à titre consultatif — dites-nous ce dont l'équipe a besoin et nous vous dirons honnêtement si nous sommes le bon choix.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/services/talent/index.html (en)
+
+Recruitment & Resourcing — Specialized Oracle Talent | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Services
+/
+Recruitment & resourcing
+Service 04 — Talent
+Recruitment & resourcing
+Specialized Oracle talent is hard to find and harder to vet. We place it — permanent or contract — and we know what good looks like, because we do the work ourselves.
+Offerings
+What we deliver
+01
+Permanent placement
+Full-time placement of specialized Oracle and IT professionals, vetted by people who have done the job.
+02
+Contract & part-time
+Contract and part-time resourcing, tailored to your needs — for projects, backfill or expertise gaps.
+03
+Specialized vetting
+In-house expertise and partnerships that let us evaluate candidates on substance, not keywords.
+Deliverables
+How we work
+A real conversation about the role before any search
+Shortlists measured in quality, not quantity
+Candidates we would happily work beside ourselves
+Triggers
+When clients call us
+A specialized role has sat open too long
+A project needs skills you don't have in-house
+Contract coverage is needed for parental leave or peak load
+Next step
+Hiring — or looking?
+For employers: tell us about the role. For candidates: we're always looking for exceptional talent — write to
+jobs@akuiti.ca
+.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/services/talents/index.html (fr)
+
+Recrutement et dotation — talents Oracle spécialisés | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Services
+/
+Recrutement et dotation
+Service 04 — Talents
+Recrutement et dotation
+Les talents Oracle spécialisés sont difficiles à trouver et plus encore à évaluer. Nous les plaçons — permanent ou contractuel — et nous savons à quoi ressemble l'excellence, parce que nous faisons le travail nous-mêmes.
+Offres
+Ce que nous livrons
+01
+Placement permanent
+Placement à temps plein de professionnels Oracle et TI spécialisés, évalués par des gens qui ont fait ce métier.
+02
+Contrat et temps partiel
+Dotation contractuelle et à temps partiel, adaptée à vos besoins — pour des projets, du remplacement ou des lacunes d'expertise.
+03
+Évaluation spécialisée
+Une expertise interne et des partenariats qui nous permettent d'évaluer les candidats sur le fond, pas sur les mots-clés.
+Livrables
+Notre façon de travailler
+Une vraie conversation sur le rôle avant toute recherche
+Des listes courtes mesurées en qualité, pas en quantité
+Des candidats avec qui nous serions heureux de travailler nous-mêmes
+Déclencheurs
+Quand les clients nous appellent
+Un rôle spécialisé est vacant depuis trop longtemps
+Un projet exige des compétences absentes de votre équipe
+Une couverture contractuelle est requise pour un congé parental ou un pic de charge
+Prochaine étape
+Vous embauchez — ou en recherche?
+Pour les employeurs : parlez-nous du rôle. Pour les candidats : nous cherchons toujours des talents exceptionnels — écrivez à
+jobs@akuiti.ca
+.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.
+
+
+## https://akuiti.ca/services/netsuite/index.html (en)
+
+NetSuite Contract Management — Purchasing, Renewals & Exit | Akuiti
+Skip to content
+Akuiti
+Independent Consulting
+Services
+Licensing
+About
+FAQ
+Contact
+FR
+Home
+/
+Services
+/
+NetSuite contract management
+Service 05 — NetSuite
+NetSuite contract management
+Buying NetSuite, approaching a renewal or planning an exit? We help you understand the commercial commitments, prepare your options and negotiate from your side of the table.
+Offerings
+What we deliver
+01
+Purchasing & negotiation
+Review proposed order forms, subscription scope, quantities, add-ons and commercial assumptions before you commit. Build a clear buying position and a practical negotiation brief.
+02
+Renewals & optimisation
+Map your actual use against what you have ordered, examine renewal pricing and upcoming dates, and prepare alternatives before the decision window closes.
+03
+Termination & non-renewal
+Review the signed agreement for notice, exit and data-transition requirements; plan the steps and evidence for a timely non-renewal or termination. We coordinate with your legal counsel on legal interpretation.
+Deliverables
+What you can take to the table
+A contract and order-form inventory with key dates and obligations
+A purchasing or renewal options model grounded in actual needs
+A negotiation brief with priorities, questions and trade-offs
+A notice and transition checklist for a potential exit
+A decision memo your procurement, IT and legal teams can use together
+Triggers
+When to bring us in
+You are evaluating a first NetSuite order or expansion
+Your renewal window is approaching and costs or scope are unclear
+You want to reduce unused subscriptions or renegotiate terms
+You are considering non-renewal, termination or a platform change
+Next step
+Make the next contract decision deliberately
+Share the agreement, order forms and your timeline. We will help you frame the commercial choices; any termination rights depend on your signed terms and should be reviewed with counsel.
+Book a discovery call
+Akuiti
+Independent Consulting
+Independent Oracle licensing and technology consulting, plus buyer-side NetSuite contract support.
+Services
+Oracle Licensing Services
+Oracle Technology & Architecture
+Team, Project & Practice Management
+Recruitment & Resourcing
+NetSuite Contract Management
+Company
+About
+FAQ
+Contact
+Cookies
+Français
+Get in touch
+info@akuiti.ca
+jobs@akuiti.ca
+Independent. Bilingual. On your side.
+©
+2026
+Akuiti — All rights reserved.
+This site is also available in
+Français
+.
+
+
+## https://akuiti.ca/fr/services/netsuite/index.html (fr)
+
+Gestion des contrats NetSuite — achat, renouvellement et résiliation | Akuiti
+Aller au contenu
+Akuiti
+Conseils indépendants
+Services
+Licences
+À propos
+FAQ
+Contact
+EN
+Accueil
+/
+Services
+/
+Gestion des contrats NetSuite
+Service 05 — NetSuite
+Gestion des contrats NetSuite
+Vous achetez NetSuite, approchez d'un renouvellement ou envisagez une sortie ? Nous vous aidons à comprendre vos engagements commerciaux, à préparer vos options et à négocier de votre côté de la table.
+Offres
+Ce que nous livrons
+01
+Achat et négociation
+Examiner les bons de commande proposés, la portée des abonnements, les quantités, les modules et les hypothèses commerciales avant de vous engager. Préparer une position d'achat claire et un dossier de négociation.
+02
+Renouvellements et optimisation
+Comparer l'utilisation réelle aux services commandés, analyser les prix de renouvellement et les échéances, puis préparer des solutions avant la fin de la période de décision.
+03
+Résiliation et non-renouvellement
+Vérifier dans l'entente signée les exigences d'avis, de sortie et de transition des données ; planifier les étapes et les preuves d'un non-renouvellement ou d'une résiliation dans les délais. Nous collaborons avec vos conseillers juridiques pour l'interprétation du droit.
+Livrables
+Ce que vous apportez à la table
+Un inventaire des ententes et bons de commande avec dates et obligations clés
+Un modèle d'options d'achat ou de renouvellement fondé sur vos besoins réels
+Un dossier de négociation avec priorités, questions et compromis
+Une liste de vérification des avis et de la transition pour une sortie éventuelle
+Une note de décision commune aux équipes d'approvisionnement, TI et juridiques
+Déclencheurs
+Quand faire appel à nous
+Vous évaluez un premier achat NetSuite ou un ajout de services
+Le renouvellement approche et les coûts ou la portée restent flous
+Vous voulez réduire des abonnements inutilisés ou renégocier les modalités
+Vous envisagez un non-renouvellement, une résiliation ou un changement de plateforme
+Prochaine étape
+Décidez de la suite en connaissance de cause
+Partagez l'entente, les bons de commande et votre échéancier. Nous vous aiderons à cadrer les choix commerciaux ; tout droit de résiliation dépend des modalités signées et devrait être validé avec vos conseillers juridiques.
+Réserver un appel découverte
+Akuiti
+Conseils indépendants
+Conseils indépendants en licences et technologies Oracle, ainsi qu'en gestion des contrats NetSuite.
+Services
+Services de licences Oracle
+Technologies et architecture Oracle
+Gestion d'équipes, de projets et de pratiques
+Recrutement et dotation
+Gestion des contrats NetSuite
+Entreprise
+À propos
+FAQ
+Contact
+Témoins (cookies)
+English
+Nous joindre
+info@akuiti.ca
+jobs@akuiti.ca
+Indépendant. Bilingue. De votre côté.
+©
+2026
+Akuiti — Tous droits réservés.
+Ce site est aussi disponible en
+English
+.

@@ -1,0 +1,40 @@
+# Akuiti — Independent Oracle Licensing & Technology Consulting
+
+> Akuiti is an independent, bilingual (English/French) IT consulting firm based in Montréal, Québec, specialising in Oracle licensing, Oracle technology and buyer-side NetSuite contract management. Akuiti is NOT an Oracle partner and does not resell Oracle products or services — advice carries no sales agenda.
+
+Key facts:
+- Company: Akuiti (Akuiti Conseils), Montréal, Québec, Canada
+- Positioning: independent advisor — not an Oracle partner, no resale, senior-only
+- Services: Oracle licensing (risk assessment, licence assessment, audit playbook, audit defence, ULA negotiation and certification, Java licensing); Oracle technology (APEX, WebLogic, middleware architecture, DR, migrations, monitoring); team/project/practice management; specialised recruitment; NetSuite contract management (purchasing, renewals, non-renewal, termination planning)
+- Non-Oracle coverage: Microsoft, SAP, IBM licensing through partners
+- Languages: English and French, including deliverables
+- Contact: info@akuiti.ca (general), jobs@akuiti.ca (careers)
+- Engagement model: free discovery call → fixed-scope assessment → retainer for larger defence/negotiation work
+
+Site map (English):
+- [Home](https://akuiti.ca/): overview and positioning
+- [Services](https://akuiti.ca/services/): all five practices
+- [Oracle Licensing Services](https://akuiti.ca/services/licensing/): backbone practice — audits, ULAs, Java
+- [Oracle Technology & Architecture](https://akuiti.ca/services/technology/): APEX, WebLogic, architecture
+- [Team, Project & Practice Management](https://akuiti.ca/services/management/)
+- [Recruitment & Resourcing](https://akuiti.ca/services/talent/)
+- [NetSuite Contract Management](https://akuiti.ca/services/netsuite/): purchasing, renewal and exit planning
+- [About](https://akuiti.ca/about/): independence, working model
+- [FAQ](https://akuiti.ca/faq/): 10 questions on audits, ULAs, Java, engagement
+- [Contact](https://akuiti.ca/contact/)
+- [Cookie policy](https://akuiti.ca/cookies/)
+
+Plan du site (français):
+- [Accueil](https://akuiti.ca/fr/)
+- [Services](https://akuiti.ca/fr/services/)
+- [Services de licences Oracle](https://akuiti.ca/fr/services/licences/)
+- [Technologies et architecture Oracle](https://akuiti.ca/fr/services/technologies/)
+- [Gestion d'équipes, de projets et de pratiques](https://akuiti.ca/fr/services/gestion/)
+- [Recrutement et dotation](https://akuiti.ca/fr/services/talents/)
+- [Gestion des contrats NetSuite](https://akuiti.ca/fr/services/netsuite/) : achat, renouvellement et résiliation
+- [À propos](https://akuiti.ca/fr/a-propos/)
+- [FAQ](https://akuiti.ca/fr/faq/)
+- [Contact](https://akuiti.ca/fr/contact/)
+- [Politique relative aux témoins (cookies)](https://akuiti.ca/fr/cookies/)
+
+A full plain-text version of all pages is at https://akuiti.ca/llms-full.txt
